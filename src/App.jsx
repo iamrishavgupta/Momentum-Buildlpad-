@@ -53,7 +53,7 @@ function App() {
   return (
     <div 
       className="relative min-h-screen text-white flex flex-col items-center justify-center p-4 bg-cover bg-center"
-      style={{ backgroundImage: "url('/earth.png')" }}
+      style={{ backgroundImage: "url('/zama.png')" }}
 
 
 
@@ -65,11 +65,11 @@ function App() {
         {showConfetti && <Confetti />}
         <div className="text-center mb-8">
           {/* Heading in pure black */}
-          <h1 className="text-4xl font-bold text-black mb-2">GoKite Quiz</h1>
+          <h1 className="text-4xl font-bold text-black mb-2">Zama Quiz</h1>
 
           {/* Subtitle in white (more visible on dark bg) */}
-          <h2 className="text-green-800 font-semibold">
-           Test your knowledge about GoKite 🚀
+          <h2 className=" text-black font-semibold">
+           Test your knowledge about Zama 🚀
           </h2>
 
         </div>
@@ -119,7 +119,7 @@ function App() {
 
             {score >= 7 ? (
               <p className="text-2xl font-semibold text-green-800 mb-6">
-                You are a GoKite chad 😎🔥
+                You are a Zama chad 😎🔥
               </p>
             ) : (
               <p className="text-xl font-semibold text-green-800 mb-6">
