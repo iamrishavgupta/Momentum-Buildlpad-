@@ -50,10 +50,10 @@ export const baseQuestions = [
   {
     question: "What is the scheduled contribution window for the sale?",
     options: [
-      "Oct 24 (10:00 AM UTC) → Oct 25 (10:00 AM UTC)",
-      "Oct 27 (10:00 AM UTC) → Oct 28 (10:00 AM UTC)",
-      "Nov 1 (00:00 UTC) → Nov 2 (00:00 UTC)",
-      "Oct 20 (12:00 UTC) → Oct 21 (12:00 UTC)",
+      "Oct 24 (10:00 AM UTC) Oct 25 (10:00 AM UTC)",
+      "Oct 27 (10:00 AM UTC) Oct 28 (10:00 AM UTC)",
+      "Nov 1 (00:00 UTC) Nov 2 (00:00 UTC)",
+      "Oct 20 (12:00 UTC) Oct 21 (12:00 UTC)",
     ],
     answer: "Oct 27 (10:00 AM UTC) → Oct 28 (10:00 AM UTC)",
   },
