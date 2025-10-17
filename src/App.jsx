@@ -53,7 +53,7 @@ function App() {
   return (
     <div 
       className="relative min-h-screen text-white flex flex-col items-center justify-center p-4 bg-cover bg-center"
-      style={{ backgroundImage: "url('/zama.png')" }}
+      style={{ backgroundImage: "url('/tum.jpg')" }}
 
 
 
@@ -65,11 +65,11 @@ function App() {
         {showConfetti && <Confetti />}
         <div className="text-center mb-8">
           {/* Heading in pure black */}
-          <h1 className="text-4xl font-bold text-black mb-2">Zama Quiz</h1>
+          <h1 className="text-4xl font-bold text-white mb-2">Momentum X Buildlpad Quiz</h1>
 
           {/* Subtitle in white (more visible on dark bg) */}
-          <h2 className=" text-black font-semibold">
-           Test your knowledge about Zama 🚀
+          <h2 className=" text-white font-semibold">
+           Test your knowledge about Momentum X Buildlpad 🚀
           </h2>
 
         </div>
@@ -78,7 +78,7 @@ function App() {
         <div className="w-full max-w-xl mb-6">
           <div className="bg-gray-700 h-3 rounded-full overflow-hidden">
             <div
-              className="h-full bg-gradient-to-r from-yellow-400 to-yellow-600 duration-500 ease-out transition-all"
+              className="h-full bg-gradient-to-r from-blue-400 to-blue-600 duration-500 ease-out transition-all"
               style={{ width: `${calculateProgress()}%` }}
             ></div>
           </div>
@@ -97,7 +97,7 @@ function App() {
             <div className="mt-6 min-h-[60px]">
               {showFeedback && (
                 <button
-                  className="bg-gradient-to-r from-yellow-400 to-yellow-600 py-3 px-6 rounded-lg font-medium shadow-lg cursor-pointer"
+                  className="bg-gradient-to-r from-blue-400 to-blue-600 py-3 px-6 rounded-lg font-medium shadow-lg cursor-pointer"
                   onClick={goToNext}
                 >
                   {currentQuestion + 1 < questions.length
@@ -109,25 +109,25 @@ function App() {
           </>
         ) : (
           <div className="text-center">
-            <h2 className="text-3xl font-bold mb-4 text-green-800">Quiz Completed 🎉</h2>
+            <h2 className="text-3xl font-bold mb-4 text-white-800">Quiz Completed 🎉</h2>
 
-            <p className="text-xl mb-4 text-green-800">
+            <p className="text-xl mb-4 text-white-800">
   You scored <span className="font-bold">{score}</span> out of {questions.length} 👉{" "}
   {Math.round((score / questions.length) * 100)}%{" "}
-  <span className="text-yellow-600">📊</span>
+  <span className="text-blue-600">📊</span>
 </p>
 
             {score >= 7 ? (
-              <p className="text-2xl font-semibold text-green-800 mb-6">
-                You are a Zama chad 😎🔥
+              <p className="text-2xl font-semibold text-white-800 mb-6">
+                Now You are Ready for Momentum X Buildlpad Sale 😎🔥
               </p>
             ) : (
-              <p className="text-xl font-semibold text-green-800 mb-6">
+              <p className="text-xl font-semibold text-white-800 mb-6">
                 Keep learning 🚀📚
               </p>
             )}
             <button
-              className="bg-gradient-to-r from-yellow-400 to-yellow-600 py-3 px-6 rounded-lg font-medium shadow-lg cursor-pointer"
+              className="bg-gradient-to-r from-blue-400 to-blue-600 py-3 px-6 rounded-lg font-medium shadow-lg cursor-pointer"
               onClick={restartQuiz}
             >
               Restart Quiz 🔄

@@ -25,9 +25,9 @@ export default function QuestionCard({
             className={`w-full py-3 px-4 rounded-lg mb-3 shadow-md 
               ${isSelected
                 ? isCorrect
-                  ? "bg-green-400 text-black"
-                  : "bg-red-400 text-black"
-                : "bg-yellow-200 hover:bg-yellow-300 text-gray-800"}
+                  ? "bg-green-400 text-black "
+                  : "bg-red-400 text-black "
+                : "bg-blue-400 hover:bg-blue-300 text-gray-900 font-semibold"}
             `}
           >
             {option}
