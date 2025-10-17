@@ -55,7 +55,7 @@ export const baseQuestions = [
       "Nov 1 (00:00 UTC) Nov 2 (00:00 UTC)",
       "Oct 20 (12:00 UTC) Oct 21 (12:00 UTC)",
     ],
-    answer: "Oct 27 (10:00 AM UTC) → Oct 28 (10:00 AM UTC)",
+    answer: "Oct 27 (10:00 AM UTC) Oct 28 (10:00 AM UTC)",
   },
   {
     question: "Which of these is NOT listed as a core product/goal of Momentum (MMT)?",
