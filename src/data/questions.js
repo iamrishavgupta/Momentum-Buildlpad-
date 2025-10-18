@@ -26,11 +26,11 @@ export const baseQuestions = [
     question: "Which assets/currencies are accepted for the MMT sale (as stated)?",
     options: [
       "ETH and BTC",
-      "SUI/USDC (Sui) & BNB (BNB Chain)",
+      "SUI (Sui) & BNB & USD1 (BNB Chain)",
       "USDT only",
       "SOL and ADA",
     ],
-    answer: "SUI/USDC (Sui) & BNB (BNB Chain)",
+    answer: "SUI (Sui) & BNB & USD1 (BNB Chain)",
   },
   {
     question: "Which program(s) were mentioned that give extra allocation/priority?",
